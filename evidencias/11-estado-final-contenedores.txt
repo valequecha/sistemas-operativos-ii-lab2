@@ -1,0 +1,6 @@
+NAME                         IMAGE                  COMMAND                  SERVICE   CREATED          STATUS                    PORTS
+wordpress-ha-lab-haproxy-1   haproxy:3.2-alpine     "docker-entrypoint.s…"   haproxy   43 minutes ago   Up 17 minutes             0.0.0.0:8404->8404/tcp, [::]:8404->8404/tcp, 0.0.0.0:803->80/tcp, [::]:803->80/tcp
+wordpress-ha-lab-mariadb-1   mariadb:11.4           "docker-entrypoint.s…"   mariadb   43 minutes ago   Up 43 minutes (healthy)   3306/tcp
+wordpress-ha-lab-redis-1     redis:7.4-alpine       "docker-entrypoint.s…"   redis     43 minutes ago   Up 43 minutes (healthy)   6379/tcp
+wordpress-ha-lab-web1-1      wordpress-ha-php:8.3   "wordpress-entrypoin…"   web1      43 minutes ago   Up 4 minutes (healthy)    80/tcp
+wordpress-ha-lab-web2-1      wordpress-ha-php:8.3   "wordpress-entrypoin…"   web2      43 minutes ago   Up 15 seconds (healthy)   80/tcp
