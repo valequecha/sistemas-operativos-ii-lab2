@@ -6,14 +6,14 @@ Laboratorio de Sistemas Operativos II realizado en Ubuntu 24.04 sobre WSL2. Se d
 
 ```mermaid
 flowchart TD
-    U[Usuario] -->|localhost:803| H[HAProxy]
-    H --> W1[web1]
-    H --> W2[web2]
-    W1 --> DB[(MariaDB)]
+    U["Usuario"] -->|"localhost:803"| H["HAProxy"]
+    H --> W1["web1"]
+    H --> W2["web2"]
+    W1 --> DB[("MariaDB")]
     W2 --> DB
-    W1 --> R[(Redis)]
+    W1 --> R[("Redis")]
     W2 --> R
-    W1 --> F[/home/orh]
+    W1 --> F["/home/orh"]
     W2 --> F
 ```
 
